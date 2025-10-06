@@ -1,6 +1,3 @@
-# TugasSistem_PersamaanNonlinear_Pertemuan6_MetodeNumerik
-Implementasi metode Jacobi, Seidel, Newton-Raphson, dan Secant untuk menyelesaikan Sistem Persamaan Non-Linear dengan Python.
-
 
 # Buatlah demonstrasi pemecahan solusi sistem persamaan linear dari materi M06 sebagai berikut:
 
